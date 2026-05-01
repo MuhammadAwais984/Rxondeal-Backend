@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_hero_style3s",
+  "info": {
+    "displayName": "heroStyle3"
+  },
+  "options": {},
+  "attributes": {
+    "heroStyle3": {
+      "type": "component",
+      "component": "components.about-hero",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

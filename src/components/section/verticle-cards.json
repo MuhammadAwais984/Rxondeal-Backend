@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_section_verticle_cards",
+  "info": {
+    "displayName": "verticleCards"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "text"
+    },
+    "cards": {
+      "type": "component",
+      "component": "components.verticle-cards",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

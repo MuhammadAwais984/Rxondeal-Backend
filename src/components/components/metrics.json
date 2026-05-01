@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_components_metrics",
+  "info": {
+    "displayName": "Metrics"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "subText": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

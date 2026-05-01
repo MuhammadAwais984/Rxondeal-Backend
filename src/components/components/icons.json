@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_components_icons",
+  "info": {
+    "displayName": "icons"
+  },
+  "options": {},
+  "attributes": {
+    "icons": {
+      "type": "enumeration",
+      "enum": [
+        "BarChart3",
+        "ShieldCheck",
+        "TrendingUp",
+        "User",
+        "Settings",
+        "ShoppingCart",
+        "Package",
+        "Globe"
+      ]
+    }
+  },
+  "config": {}
+}

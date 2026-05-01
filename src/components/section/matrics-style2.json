@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_matrics_style2s",
+  "info": {
+    "displayName": "matricsStyle2"
+  },
+  "options": {},
+  "attributes": {
+    "metricsStyle2": {
+      "type": "component",
+      "component": "components.metrics",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

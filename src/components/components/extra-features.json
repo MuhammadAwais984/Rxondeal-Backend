@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_components_extra_features",
+  "info": {
+    "displayName": "extraFeatures"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "component",
+      "component": "components.icons",
+      "repeatable": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

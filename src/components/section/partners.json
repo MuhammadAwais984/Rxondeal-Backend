@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_section_partners",
+  "info": {
+    "displayName": "partners"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "partners": {
+      "type": "component",
+      "component": "components.partners",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_section_hero_style2s",
+  "info": {
+    "displayName": "heroStyle2"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "default",
+        "dark",
+        "light",
+        "minimal"
+      ]
+    }
+  },
+  "config": {}
+}

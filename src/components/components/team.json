@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_components_teams",
+  "info": {
+    "displayName": "team"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "members": {
+      "type": "component",
+      "component": "components.members",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

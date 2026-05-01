@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_components_onboards",
+  "info": {
+    "displayName": "onboard"
+  },
+  "options": {},
+  "attributes": {
+    "icons": {
+      "type": "component",
+      "component": "components.icons",
+      "repeatable": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "subText": {
+      "type": "string"
+    },
+    "points": {
+      "type": "component",
+      "component": "components.bullet-points",
+      "repeatable": true
+    },
+    "button": {
+      "type": "component",
+      "component": "buttons.text",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

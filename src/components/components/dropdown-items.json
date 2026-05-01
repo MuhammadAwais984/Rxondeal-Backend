@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_components_dropdown_items",
+  "info": {
+    "displayName": "dropdownItems"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

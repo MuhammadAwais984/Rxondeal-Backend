@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_teams",
+  "info": {
+    "displayName": "team"
+  },
+  "options": {},
+  "attributes": {
+    "team": {
+      "type": "component",
+      "component": "components.team",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

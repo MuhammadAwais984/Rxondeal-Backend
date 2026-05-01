@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_create_accounts",
+  "info": {
+    "displayName": "createAccount"
+  },
+  "options": {},
+  "attributes": {
+    "createAccount": {
+      "type": "component",
+      "component": "components.create-account",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

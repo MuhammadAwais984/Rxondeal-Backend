@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_about_heroes",
+  "info": {
+    "displayName": "aboutHero"
+  },
+  "options": {},
+  "attributes": {
+    "aboutHero": {
+      "type": "component",
+      "component": "components.about-hero",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

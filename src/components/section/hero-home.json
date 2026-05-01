@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_hero_homes",
+  "info": {
+    "displayName": "heroHome"
+  },
+  "options": {},
+  "attributes": {
+    "heroHome": {
+      "type": "component",
+      "component": "components.hero-home",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

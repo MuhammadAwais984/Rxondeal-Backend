@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_metrics",
+  "info": {
+    "displayName": "Metrics"
+  },
+  "options": {},
+  "attributes": {
+    "metrics": {
+      "type": "component",
+      "component": "components.metrics",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

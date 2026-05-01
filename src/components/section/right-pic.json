@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_right_pics",
+  "info": {
+    "displayName": "RightPic"
+  },
+  "options": {},
+  "attributes": {
+    "RightPic": {
+      "type": "component",
+      "component": "components.pic-section",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

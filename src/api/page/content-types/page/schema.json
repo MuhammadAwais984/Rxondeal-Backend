@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid"
+    },
+    "sections": {
+      "type": "dynamiczone",
+      "components": [
+        "section.stats",
+        "section.questions-answer",
+        "section.hero-home",
+        "section.metrics",
+        "section.features",
+        "section.extra-features",
+        "section.left-pic",
+        "section.right-pic",
+        "section.create-account",
+        "section.about-hero",
+        "section.about-story",
+        "section.about-features",
+        "section.team",
+        "section.partners",
+        "section.form",
+        "section.message",
+        "section.overview",
+        "section.onboard",
+        "section.points",
+        "section.verticle-cards",
+        "section.matrics-style2",
+        "section.hero-style2",
+        "section.hero-style3"
+      ]
+    }
+  }
+}

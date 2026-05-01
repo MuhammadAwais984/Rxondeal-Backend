@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_components_create_accounts",
+  "info": {
+    "displayName": "createAccount"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "buttons": {
+      "type": "component",
+      "component": "buttons.text",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_components_fields",
+  "info": {
+    "displayName": "fields"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string"
+    },
+    "placeholder": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

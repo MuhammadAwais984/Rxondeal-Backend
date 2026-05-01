@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_messages",
+  "info": {
+    "displayName": "message"
+  },
+  "options": {},
+  "attributes": {
+    "message": {
+      "type": "component",
+      "component": "components.message",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

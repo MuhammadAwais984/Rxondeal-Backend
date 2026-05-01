@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_stats",
+  "info": {
+    "displayName": "stats"
+  },
+  "options": {},
+  "attributes": {
+    "Stats": {
+      "type": "component",
+      "component": "components.stats",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

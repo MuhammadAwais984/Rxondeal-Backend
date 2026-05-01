@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_about_stories",
+  "info": {
+    "displayName": "aboutStory"
+  },
+  "options": {},
+  "attributes": {
+    "aboutStory": {
+      "type": "component",
+      "component": "components.about-story",
+      "repeatable": false
+    }
+  },
+  "config": {}
+}

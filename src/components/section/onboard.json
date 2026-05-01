@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_section_onboards",
+  "info": {
+    "displayName": "onboard"
+  },
+  "options": {},
+  "attributes": {
+    "onboard": {
+      "type": "component",
+      "component": "components.onboard",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

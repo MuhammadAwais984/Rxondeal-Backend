@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_section_points",
+  "info": {
+    "displayName": "points"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subText": {
+      "type": "customField",
+      "customField": "plugin::ckeditor5.CKEditor",
+      "options": {
+        "preset": "defaultMarkdown"
+      }
+    },
+    "points": {
+      "type": "component",
+      "component": "components.bullet-points",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

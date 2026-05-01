@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_section_extra_features",
+  "info": {
+    "displayName": "extraFeatures"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "extraFeatures": {
+      "type": "component",
+      "component": "components.extra-features",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_components_about_heroes",
+  "info": {
+    "displayName": "aboutHero"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "variant": {
+      "type": "enumeration",
+      "enum": [
+        "default",
+        "dark",
+        "light",
+        "minimal"
+      ]
+    }
+  },
+  "config": {}
+}

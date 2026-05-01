@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_components_hero_homes",
+  "info": {
+    "displayName": "heroHome"
+  },
+  "options": {},
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "tiltle": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "text"
+    },
+    "buttons": {
+      "type": "component",
+      "component": "buttons.text",
+      "repeatable": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

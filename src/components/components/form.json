@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_components_forms",
+  "info": {
+    "displayName": "form"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "fileds": {
+      "type": "component",
+      "component": "components.fields",
+      "repeatable": true
+    },
+    "button": {
+      "type": "component",
+      "component": "buttons.text",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
